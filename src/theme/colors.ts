@@ -1,0 +1,16 @@
+export const colors = {
+  background: '#2D2D2D',
+  backgroundDark: '#252525',
+  orange: '#FF6600',
+  orangeLight: '#FF8833',
+  olive: '#8B8B5E',
+  oliveDark: '#6B6B45',
+  oliveLight: '#B5B58A',
+  oliveHighlight: '#CCCC99',
+  white: '#FFFFFF',
+  whiteTransparent: 'rgba(255,255,255,0.8)',
+  grayDark: '#3A3A3A',
+  grayMedium: '#4A4A4A',
+  trackBarBg: '#6B6B45',
+  trackBarProgress: '#4A4A3A',
+};
